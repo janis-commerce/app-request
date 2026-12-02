@@ -5,15 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
-
-### Changed
-
-- **Internal** The Slack notice for each published version now comes from the organization reusable workflow, so the repo no longer keeps its own notification scripts and webhook secret [ATR-3164](https://janiscommerce.atlassian.net/browse/ATR-3164)
-
-### Removed
-
-- **Internal** The workflow that regenerated and auto-committed the README on every tag was removed; the README is now maintained by hand [ATR-3164](https://janiscommerce.atlassian.net/browse/ATR-3164)
+[Unreleased]
 
 ### 2.8.0 - 2026-03-25
 
